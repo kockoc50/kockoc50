@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="he" dir="rtl">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>פמי פרימיום | ניהול משימות ו-CRM</title>
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<header class="topbar">
+  <div class="brand">
+    <span class="brand-title">פמי פרימיום</span>
+    <span class="brand-sub">מערכת ניהול משימות ולקוחות.</span>
+  </div>
+  <div class="logo-slot" title="לוגו">
+    <img src="logo.png" alt="לוגו" onerror="this.replaceWith(Object.assign(document.createElement('span'),{className:'logo-text',textContent:'KA'}))">
+  </div>
+</header>
+
+<nav class="tabs" id="tabs">
+  <button data-view="dashboard" class="active">לוח בקרה</button>
+  <button data-view="tasks">משימות</button>
+  <button data-view="clients">לקוחות</button>
+  <button data-view="pipeline">הזדמנויות</button>
+  <button data-view="activities">יומן פעילות</button>
+  <button data-view="about">אודות החברה</button>
+  <button data-view="settings">הגדרות</button>
+</nav>
+
+<main id="view"></main>
+
+<div class="modal-backdrop" id="modal" hidden>
+  <div class="modal">
+    <div class="modal-head">
+      <h2 id="modal-title"></h2>
+      <button class="icon-btn" id="modal-close" aria-label="סגירה">✕</button>
+    </div>
+    <div id="modal-body"></div>
+  </div>
+</div>
+
+<script src="app.js"></script>
+</body>
+</html>
